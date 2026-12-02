@@ -162,11 +162,11 @@ Desarrollador Full Stack con enfoque en Backend y arquitectura de software. Impl
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#1](https://github.com/jevg2003/smurfit-westrock-colombia/pull/1) in [jevg2003/smurfit-westrock-colombia](https://github.com/jevg2003/smurfit-westrock-colombia)
-2. 💪 Opened PR [#1](https://github.com/nicoarbelaez/defi/pull/1) in [nicoarbelaez/defi](https://github.com/nicoarbelaez/defi)
-3. 💪 Opened PR [#46](https://github.com/nicoarbelaez/claude-identity/pull/46) in [nicoarbelaez/claude-identity](https://github.com/nicoarbelaez/claude-identity)
-4. 💪 Opened PR [#2](https://github.com/nicoarbelaez/appsalon/pull/2) in [nicoarbelaez/appsalon](https://github.com/nicoarbelaez/appsalon)
-5. 💪 Opened PR [#45](https://github.com/nicoarbelaez/living-sports-app/pull/45) in [nicoarbelaez/living-sports-app](https://github.com/nicoarbelaez/living-sports-app)
+1. 🎉 Merged PR [#1](https://github.com/jevg2003/smurfit-westrock-colombia/pull/1) in [jevg2003/smurfit-westrock-colombia](https://github.com/jevg2003/smurfit-westrock-colombia)
+2. 🎉 Merged PR [#2](https://github.com/jevg2003/smurfit-westrock-colombia/pull/2) in [jevg2003/smurfit-westrock-colombia](https://github.com/jevg2003/smurfit-westrock-colombia)
+3. 💪 Opened PR [#1](https://github.com/jevg2003/smurfit-westrock-colombia/pull/1) in [jevg2003/smurfit-westrock-colombia](https://github.com/jevg2003/smurfit-westrock-colombia)
+4. 💪 Opened PR [#1](https://github.com/nicoarbelaez/defi/pull/1) in [nicoarbelaez/defi](https://github.com/nicoarbelaez/defi)
+5. 💪 Opened PR [#46](https://github.com/nicoarbelaez/claude-identity/pull/46) in [nicoarbelaez/claude-identity](https://github.com/nicoarbelaez/claude-identity)
 <!--END_SECTION:activity-->
 
 ### 🏆 GitHub Trophies
