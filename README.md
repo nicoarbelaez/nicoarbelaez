@@ -162,11 +162,11 @@ Desarrollador Full Stack con enfoque en Backend y arquitectura de software. Impl
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#16](https://github.com/nicoarbelaez/invictus/pull/16) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
-2. 🎉 Merged PR [#15](https://github.com/nicoarbelaez/invictus/pull/15) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
-3. 💪 Opened PR [#15](https://github.com/nicoarbelaez/invictus/pull/15) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
-4. 🎉 Merged PR [#14](https://github.com/nicoarbelaez/invictus/pull/14) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
-5. 💪 Opened PR [#14](https://github.com/nicoarbelaez/invictus/pull/14) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
+1. 🎉 Merged PR [#17](https://github.com/nicoarbelaez/invictus/pull/17) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
+2. 💪 Opened PR [#17](https://github.com/nicoarbelaez/invictus/pull/17) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
+3. 🎉 Merged PR [#16](https://github.com/nicoarbelaez/invictus/pull/16) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
+4. 💪 Opened PR [#16](https://github.com/nicoarbelaez/invictus/pull/16) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
+5. 🎉 Merged PR [#15](https://github.com/nicoarbelaez/invictus/pull/15) in [nicoarbelaez/invictus](https://github.com/nicoarbelaez/invictus)
 <!--END_SECTION:activity-->
 
 ### 🏆 GitHub Trophies
